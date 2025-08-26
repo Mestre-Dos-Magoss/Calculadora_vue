@@ -3,7 +3,7 @@
   import HeaderCalc from './components/Header_Calc.vue';
   import DisplayCalc from './components/Display_Calc.vue';
   import Calculo from './components/Calculo.vue';
-
+  
   const estado = reactive({
     a : 0,
     b : 0,
@@ -50,7 +50,6 @@
   }
 
 </script>
-
 <template>
   <div class="container">
     <div class="calculadora">
@@ -60,7 +59,6 @@
     </div>
   </div>
 </template>
-
 <style scoped>
    template{
     background-color: #000000;
